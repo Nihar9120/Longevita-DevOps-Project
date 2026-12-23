@@ -1,4 +1,4 @@
-# Longevita - Your Ultimate Health check-up 🌍✈️
+# Longevita - Your Ultimate Health check-up 🏥 🩺 ❤️‍🩹 🧑‍⚕️ 🩻 💉 🧪 🩸 💊 🩹 🫀 🫁 🦷
 
 Longevita is a simple MERN Health check-up website ✈ This project is aimed to help people to contribute in open source, upskill in react and also master git.
 
