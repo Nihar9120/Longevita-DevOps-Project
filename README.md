@@ -337,7 +337,9 @@ sudo apt-get install trivy -y
 #
 - <b>Now again, Go to <mark> Manage Jenkins --> System</mark> and search for Global Trusted Pipeline Libraries:</b
 ![image](https://github.com/Nihar9120/Longevita-DevOps-Project/blob/main/assets/jenkins-shared-libraries-config-1.png)
-![image](https://github.com/user-attachments/assets/1ca83b43-ce85-4970-941d-9a819ce4ecfd)
+![image](https://github.com/Nihar9120/Longevita-DevOps-Project/blob/main/assets/jenkins-shared-libraries-config-2.png)
+![image](https://github.com/Nihar9120/Longevita-DevOps-Project/blob/main/assets/jenkins-shared-libraries-in-pipeline.png)
+
 #
 - <b>Login to SonarQube server, go to <mark>Administration --> Webhook</mark> and click on create </b>
 ![image](https://github.com/user-attachments/assets/16527e72-6691-4fdf-a8d2-83dd27a085cb)
