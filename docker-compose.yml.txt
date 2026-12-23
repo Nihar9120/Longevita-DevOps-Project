@@ -1,0 +1,47 @@
+services:
+ postgres:
+  container_name: longevita-pgdb
+  image: postgres:16-alpine
+  ports:
+   - "5432:5432"
+  volumes:
+   - longevita_pgdata:/var/lib/postgresql/data  #Linux (Debian/Ubuntu): Common default loc.
+# - longevita-pgdata:/var/lib/pgsql/data     Linux (Fedora/RHEL): Common default loc.
+  environment:
+   POSTGRES_USER:admin
+   POSTGRES_PASSWORD:admin
+   POSTGRES_DB:longevita
+  restart: unless-stopped
+
+ backend:
+  container_name: longevita_backend
+  build: ./backend
+  ports:
+   - "4000:4000"
+  env_file:
+   - ./backend/.env.sample
+  depends_on:
+   - postgres
+
+ frontend:
+  container_name:
+  build: ./frontend
+  ports:
+   - "3000:3000"
+  env_file:
+   - ./frontend/.env.sample
+  depends_on:
+   - backend
+  restart: unless-stopped
+  
+ redis:
+  container_name: redis-service
+  image: redis:7.0.5-alpine
+  restart: unless-stopped
+  expose:
+   - 6379
+  depends_on:
+   - postgres
+
+volumes:
+  longevita_pgdata:
