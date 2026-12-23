@@ -7,10 +7,10 @@ Longevita is a simple MERN Health check-up website 🩺🧑‍⚕️ This projec
 
 # Longevita Mega Project End to End Implementation
 
-### In this demo, we will see how to deploy an end to end three tier MERN stack application on EKS cluster.
+### In this project, we will see how to deploy an end to end three tier MERN stack application on EKS cluster.
 #
 ### <mark>Project Deployment Flow:</mark>
-<img src="https://github.com/DevMadhup/Wanderlust-Mega-Project/blob/main/Assets/DevSecOps%2BGitOps.gif" />
+<img src="./assets/Longevita_DevSecOps+GitOps.gif" />
 
 #
 
