@@ -2,7 +2,7 @@
 
 Longevita is a simple MERN Health check-up website ✈ This project is aimed to help people to contribute in open source, upskill in react and also master git.
 
-![Preview Image](https://github.com/Longevita-DevOps-Project/assets/Longevita.png)
+<img src="https://github.com/Longevita-DevOps-Project/blob/main/Assets/Longevita.png" />
 #
 
 # Longevita Mega Project End to End Implementation
